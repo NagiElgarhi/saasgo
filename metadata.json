@@ -1,0 +1,8 @@
+{
+  "name": "Copy of SaaS Gate -Arabic  Edition",
+  "description": "An e-book about building SaaS applications.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "prompt": ""
+}
